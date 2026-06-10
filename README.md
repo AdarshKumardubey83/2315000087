@@ -1,1 +1,0 @@
-This repository is for the Assessment for Afford Medical Technologies Private Limited
